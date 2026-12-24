@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="t d">
+<title id="t">Tool-free bayonet locking bar: push, turn, release</title><desc id="d">Diagram of the new carrier and shared keeper with two quarter-turn T-keys. Sections show the locked foot in a keyed recess and depressed foot rotating in a circular pocket.</desc>
+<defs><marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#427B65"/></marker></defs>
+<rect width="1200" height="820" rx="18" fill="#EFF3F0"/>
+<g font-family="Arial,sans-serif" fill="#26332F">
+<text x="40" y="58" font-size="32" font-weight="bold">Tool-free bayonet keeper</text><text x="40" y="86" font-size="17" fill="#66766E">V2 3U prototype · same plate and inserts · two push-to-turn T-keys</text>
+<rect x="40" y="112" width="465" height="315" rx="15" fill="white"/><text x="64" y="145" font-size="21" font-weight="700">Top view · bar installed</text>
+<g transform="translate(67 171) scale(4.65)">
+ <rect width="86" height="52" rx="1" fill="#333D42"/><rect x="2.5" y="2.5" width="81" height="47" fill="#536062"/>
+ <rect x="7" y="5" width="72" height="35" fill="#6B9184"/><rect x="8" y="8" width="22" height="20" fill="#9BAFBA"/><rect x="10" y="10" width="18" height="16" fill="#526B76"/>
+ <rect x="32" y="8" width="46" height="20" fill="#A6BCA1"/><rect x="34" y="10" width="42" height="16" fill="#637B60"/>
+ <rect x="5" y="28.5" width="76" height="21" fill="#C69A61"/>
+ <g fill="#637D70" stroke="#324C42" stroke-width=".3"><circle cx="10" cy="46.8" r="4.8"/><circle cx="76" cy="46.8" r="4.8"/></g>
+ <g fill="#D0DCD3" stroke="#637D70" stroke-width=".3"><rect x="7" y="40.8" width="6" height="12" rx=".8"/><rect x="73" y="40.8" width="6" height="12" rx=".8"/></g>
+</g>
+<text x="70" y="410" font-size="14" fill="#62716B">The two keys retain the shared rear bar.</text>
+<rect x="525" y="112" width="635" height="315" rx="15" fill="white"/><text x="550" y="145" font-size="21" font-weight="700">Unlock sequence</text>
+<g transform="translate(565 178)">
+ <g transform="translate(0 0)"><circle cx="70" cy="65" r="60" fill="#E8ECE8"/><rect x="19" y="51" width="102" height="28" rx="4" fill="#C69A61"/><circle cx="70" cy="65" r="30" fill="#637D70"/><rect x="56" y="20" width="28" height="90" rx="5" fill="#BDD0C4"/><path d="M70 6V36" stroke="#427B65" stroke-width="3" marker-end="url(#a)"/><text x="70" y="146" text-anchor="middle" font-size="17" font-weight="700">Press</text><text x="70" y="169" text-anchor="middle" font-size="13">Compress washer</text></g>
+ <g transform="translate(190 0)"><circle cx="70" cy="65" r="60" fill="#E8ECE8"/><rect x="19" y="51" width="102" height="28" rx="4" fill="#C69A61"/><circle cx="70" cy="65" r="30" fill="#637D70"/><rect x="25" y="51" width="90" height="28" rx="5" fill="#BDD0C4"/><path d="M70 12A53 53 0 0 1 123 65" fill="none" stroke="#427B65" stroke-width="3" marker-end="url(#a)"/><text x="70" y="146" text-anchor="middle" font-size="17" font-weight="700">Turn 90°</text><text x="70" y="169" text-anchor="middle" font-size="13">Align with throat</text></g>
+ <g transform="translate(380 0)"><circle cx="70" cy="65" r="60" fill="#E8ECE8"/><rect x="19" y="51" width="102" height="28" rx="4" fill="#C69A61"/><rect x="43" y="59" width="54" height="12" fill="#344B44"/><rect x="25" y="17" width="90" height="20" rx="5" fill="#BDD0C4"/><path d="M70 58V4" stroke="#427B65" stroke-width="3" marker-end="url(#a)"/><text x="70" y="146" text-anchor="middle" font-size="17" font-weight="700">Lift</text><text x="70" y="169" text-anchor="middle" font-size="13">Remove key and bar</text></g>
+</g>
+<text x="550" y="405" font-size="14" fill="#62716B">Reverse the sequence to lock. Lift-check both keys.</text>
+<rect x="40" y="447" width="550" height="322" rx="15" fill="white"/><text x="64" y="482" font-size="21" font-weight="700">Locked · foot seated in recess</text>
+<g transform="translate(100 500)">
+ <!-- enlarged Y-section: slot, foot and retainer shoulder -->
+ <path d="M0 190H270V241H0Z M87 190H183V221H87Z" fill-rule="evenodd" fill="#3D484D"/>
+ <path d="M0 105H270V190H0Z M111 105H159V190H111Z" fill-rule="evenodd" fill="#C69A61"/>
+ <rect x="117" y="41" width="36" height="181" fill="#BDD0C4"/>
+ <rect x="88" y="210" width="94" height="17" rx="2" fill="#BDD0C4"/>
+ <rect x="109" y="43" width="52" height="22" rx="2" fill="#BDD0C4"/>
+ <rect x="64" y="15" width="142" height="31" rx="5" fill="#BDD0C4"/>
+ <rect x="75" y="68" width="34" height="37" fill="#637D70"/><rect x="161" y="68" width="34" height="37" fill="#637D70"/>
+ <path d="M183 210H290" stroke="#62716B"/><text x="298" y="214" font-size="13">T-foot</text>
+ <path d="M194 87H290" stroke="#62716B"/><text x="298" y="91" font-size="13">Flex washer</text>
+ <path d="M162 54H290" stroke="#62716B"/><text x="298" y="58" font-size="13">Lift-limiting collar</text>
+ </g><text x="64" y="748" font-size="14" fill="#62716B">Washer biases key upward into cross recess.</text>
+<rect x="610" y="447" width="550" height="322" rx="15" fill="white"/><text x="634" y="482" font-size="21" font-weight="700">Pressed · free to rotate</text>
+<g transform="translate(670 500)">
+ <path d="M0 190H270V241H0Z M87 190H183V221H87Z" fill-rule="evenodd" fill="#3D484D"/>
+ <path d="M0 105H270V190H0Z M111 105H159V190H111Z" fill-rule="evenodd" fill="#C69A61"/>
+ <rect x="117" y="61" width="36" height="168" fill="#BDD0C4"/>
+ <rect x="88" y="228" width="94" height="17" rx="2" fill="#BDD0C4"/>
+ <rect x="109" y="63" width="52" height="22" rx="2" fill="#BDD0C4"/>
+ <rect x="64" y="35" width="142" height="31" rx="5" fill="#BDD0C4"/>
+ <rect x="75" y="85" width="34" height="20" fill="#637D70"/><rect x="161" y="85" width="34" height="20" fill="#637D70"/>
+ <path d="M135 5V32" stroke="#427B65" stroke-width="3" marker-end="url(#a)"/>
+ <path d="M183 236H290" stroke="#62716B"/><text x="298" y="240" font-size="13">Circular pocket</text>
+ <path d="M195 95H290" stroke="#62716B"/><text x="298" y="99" font-size="13">Compressed washer</text>
+ </g><text x="634" y="748" font-size="14" fill="#62716B">Nominal stroke 0.8 mm; section enlarged, not to scale.</text>
+<text x="40" y="798" font-size="14" fill="#62716B">No glue or metal fasteners in this lock prototype. Washer force, tolerances, durability, and enclosure clearance require physical tests.</text>
+</g></svg>

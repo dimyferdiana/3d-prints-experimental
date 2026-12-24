@@ -12,7 +12,7 @@ The enclosure direction combines rounded corners, a ribbed matte-black shell, re
 - Shared rear keeper both retains the baseplate (rear stop) and blocks the insert release direction.
 - No adhesive, magnet, or individual fastener for each insert.
 - Individual 1U / multi-unit inserts, split trays and full trays are planned to use the same pitch. Prototype pitch is 24 mm; **not** final product dimensions.
-- The keeper prototype uses two M3 fasteners and captive nuts, a design decision for testing positive retention. This is a shared mechanical lock, not yet tool-free. Thumb screws or a printed clip alternative can be evaluated later.
+- The initial keeper uses two M3 fasteners and captive nuts. A tool-free push-turn bayonet keeper alternative is now available as a separate test prototype (see iteration 4); the original remains as a fallback.
 
 ![Assembly and dovetail cross-section](assets/assembly-guide.svg)
 
@@ -21,7 +21,7 @@ The enclosure direction combines rounded corners, a ribbed matte-black shell, re
 | Stage | Deliverable | Status |
 |---|---|---|
 | V2 plan | Rugged shell, separate insert plate, 1U / 2U grid | Approved direction documented |
-| Interface prototype | 3U carrier, baseplate, shared rear keeper, dummy modules | CAD/STL complete |
+| Interface prototype | 3U carrier, baseplate, shared rear keeper, dummy modules; tool-free bayonet alternative | CAD/STL complete; physical testing pending |
 | Fit and retention experiments | 0.20 / 0.30 / 0.40 mm per-side XY | Physical test pending |
 | Product styling | Open, closed and exploded Blender concept | Done |
 | Hinge and outer latch | Replaceable-pin hinge, rotary hook and over-center quick-release coupons | CAD/STL complete; physical test pending |
@@ -71,4 +71,20 @@ The quick-release prototype uses a lever, slotted draw link, closed stop and kee
 - [Parametric OpenSCAD source](cad/quick-release/overcenter-latch.scad).
 - [Digital checks](cad/quick-release/validate.py): four meshes passed closed-edge/positive-volume checks; 24 sampled intersections had zero positive-volume overlap. The nominal motion model used up to 0.25 mm compliant keeper movement across dead center. Physical testing, actual hardware head clearance and continuous release remain pending.
 
-There are now 16 V2 prototype STL files (7 modular interface, 5 hinge/rotary hook, 4 quick-release). V1 and the earlier latch remain available. Next integrate the chosen mechanical components after fit/retention tests and measured battery/card requirements. Evaluate a tool-free shared baseplate keeper separately if desired.
+There are now 16 V2 prototype STL files (7 modular interface, 5 hinge/rotary hook, 4 quick-release). V1 and the earlier latch remain available. Next integrate the chosen mechanical components after fit/retention tests and measured battery/card requirements. The tool-free shared baseplate keeper prototype is documented below.
+
+
+## Iteration 4 — tool-free bayonet keeper
+
+![Tool-free keeper concept with one key seated, one lifted](assets/renders/bayonet-keeper-prototype.jpg)
+
+Actual prototype meshes visualized in Blender. A new 86 × 52 mm carrier and matching rear bar reuse the existing dovetail baseplate and inserts. Two removable printed T-keys, each biased upward by a flexible split washer, use a keyed cross recess to prevent reverse rotation unless depressed. No glue or metal screws in this keeper variant. The split washer requires appropriate flexible material and physical rebound testing.
+
+![Bayonet release and locking principle](assets/bayonet-assembly.svg)
+
+- [Tool-free keeper test guide and four new STL links](prototypes/tool-free-keeper-test.md).
+- [Editable OpenSCAD model](cad/tool-free/bayonet-keeper.scad).
+- [Digital validation source](cad/tool-free/validate.py): four closed-edge/positive-volume STL checks and 27 sampled compatibility/retention checks passed. These are nominal geometric checks, not proof of spring behavior, retention force or fatigue.
+- [Prototype mesh render source](assets/renders/render-bayonet.py).
+
+The original M3-fastened keeper remains available; appropriate thumb screws are a simpler alternative if flexible washer performance is inadequate. No final lid clearance, enclosure seal, or physical retention is established. There are now **20 V2 prototype STL files** (7 original interface, 5 hinge/rotary hook, 4 quick-release latch, 4 bayonet keeper). Next: physical fit/retention validation, determine camera-specific requirements and enclosure dimensions, then integrate the chosen mechanisms into full case CAD.
