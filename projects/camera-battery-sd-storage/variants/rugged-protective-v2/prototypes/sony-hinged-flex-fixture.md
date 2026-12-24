@@ -1,0 +1,9 @@
+# Hinged fixture for Sony captive-flex latch coupon
+
+Experimental test fixture only: [shell](../exports/sony-latch/hinged-shell.stl), [lid](../exports/sony-latch/hinged-lid.stl), [flex beam from v0.3](../exports/sony-latch/flex-beam.stl), [OpenSCAD master](../cad/sony-latch/hinged-flex-fixture.scad).
+
+This fixture adds a rear three-knuckle hinge with nominal 3.4 mm bore and brings the front coupons together. It uses a cut-down front coupon whose top was reduced from Z30 to Z28, because the earlier coupon's nominal lid position overlapped the shell by 2 mm. Fixture side rails and 4 mm coupon walls do not reproduce the full Sony case. A nominal M3 pin, pivot retention, fasteners for the beam, and clearances must be selected and physically verified; hardware is not included. Inspect build orientation, long unsupported regions and hinge bores in the slicer. The exported lid retains assembly coordinates; reposition on the bed.
+
+With beam and hardware omitted, OpenSCAD intersection checks were empty for lid angles -20, -45, -70 and -100 degrees. At 0 degrees, a zero-thickness coplanar result produced a non-manifold warning: contact surfaces were not demonstrated to have a positive-volume intersection, but were not cleared either. These are sampled static checks and do not validate continuous movement. Positive angles 20 and 45 showed intersections; that is not the intended opening direction. Beam, fasteners, clearance, hook engagement, elastic strain, pin fit and the main case are not covered by these checks. The assembly preview is only a visual placement and does not simulate deflection. The hook and lid can overlap before the beam flexes.
+
+Print coupon and test using dummy loads. Actual closing, release, retention and fatigue are untested. No waterproof or transport protection claim. A redesigned fixture or latch may be needed after testing; do not transport batteries in the unfinished design.
