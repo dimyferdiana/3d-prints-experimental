@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="840" viewBox="0 0 1200 840" role="img" aria-labelledby="title desc">
+<title id="title">Glue-free removable baseplate and local dovetail mechanism</title>
+<desc id="desc">Three top views showing plate installation, individual drop and slide, and rear keeper secured with two screws. Cross-section explains the dovetail and rear stop.</desc>
+<defs>
+<marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#33785E"/></marker>
+<g id="carrier"><rect width="86" height="52" rx="1" fill="#323A40"/><rect x="2.5" y="2.5" width="81" height="47" fill="#555E64"/>
+<rect x="4.7" y="10" width="2" height="26" fill="#808C90"/><rect x="79.3" y="10" width="2" height="26" fill="#808C90"/>
+<circle cx="10" cy="46" r="4" fill="#30383C"/><circle cx="76" cy="46" r="4" fill="#30383C"/><g fill="#BFC7C8"><circle cx="10" cy="46" r="1.7"/><circle cx="76" cy="46" r="1.7"/></g></g>
+<g id="plate"><rect width="72" height="35" rx=".3" fill="#8BA9A0"/><g fill="#37695E" stroke="#254D43" stroke-width=".3"><rect x="7.5" y="15" width="9" height="6"/><rect x="31.5" y="15" width="9" height="6"/><rect x="55.5" y="15" width="9" height="6"/></g></g>
+<g id="lip"><rect x="7" y="2.5" width="72" height="4" fill="#22282D" stroke="#B9C3C4" stroke-width=".2"/></g>
+<g id="mod1"><rect width="22" height="20" fill="#B4C7D1" stroke="#687C89" stroke-width=".3"/><rect x="2" y="2" width="18" height="16" fill="#526674" stroke="#D5E0E4" stroke-width=".25"/></g>
+<g id="mod2"><rect width="46" height="20" fill="#B9C9AA" stroke="#728569" stroke-width=".3"/><rect x="2" y="2" width="42" height="16" fill="#62775B" stroke="#E0E8D7" stroke-width=".25"/></g>
+</defs>
+<rect width="1200" height="840" rx="18" fill="#F1F4F1"/>
+<g font-family="Arial,sans-serif" fill="#202C28">
+<text x="42" y="58" font-size="32" font-weight="700">Rugged V2 — modular locking prototype</text>
+<text x="42" y="88" font-size="17" fill="#607069">3U test carrier • No adhesive • 86 × 52 mm • Top views, front at top</text>
+<g transform="translate(40 115)"><rect width="360" height="354" rx="14" fill="#FFF"/>
+<text x="18" y="31" font-size="20" font-weight="700">1. Install baseplate</text>
+<g transform="translate(25 65) scale(3.6)">
+<use href="#carrier"/><use href="#plate" x="7" y="6.8"/><use href="#lip"/>
+<path d="M43 15V6.8" fill="none" stroke="#33785E" stroke-width="1" marker-end="url(#arr)"/>
+</g><text x="22" y="280" font-size="15">Lower plate, then slide ~1.8 mm</text><text x="22" y="299" font-size="15">under the fixed front lip.</text></g>
+<g transform="translate(420 115)"><rect width="360" height="354" rx="14" fill="#FFF"/>
+<text x="18" y="31" font-size="20" font-weight="700">2. Drop, then slide</text>
+<g transform="translate(25 65) scale(3.6)">
+<use href="#carrier"/><use href="#plate" x="7" y="5"/><use href="#lip"/>
+<use href="#mod2" x="32" y="8"/>
+<rect x="8" y="8" width="22" height="20" fill="none" stroke="#D7EEE0" stroke-dasharray="1 1" stroke-width=".5"/>
+<use href="#mod1" x="8" y="18"/>
+<path d="M19 32V9" fill="none" stroke="#33785E" stroke-width="1" marker-end="url(#arr)"/>
+</g><text x="22" y="280" font-size="15">Lower 1U into its local relief; slide</text><text x="22" y="299" font-size="15">10 mm forward. Other inserts stay put.</text></g>
+<g transform="translate(800 115)"><rect width="360" height="354" rx="14" fill="#FFF"/>
+<text x="18" y="31" font-size="20" font-weight="700">3. Fit shared keeper</text>
+<g transform="translate(25 65) scale(3.6)">
+<use href="#carrier"/><use href="#plate" x="7" y="5"/><use href="#lip"/>
+<use href="#mod1" x="8" y="8"/><use href="#mod2" x="32" y="8"/>
+<rect x="5" y="28.5" width="76" height="21" fill="#C69A61" stroke="#8C6436" stroke-width=".3"/>
+<g fill="#D9DDDC" stroke="#434C4E" stroke-width=".2"><circle cx="10" cy="46" r="2.6"/><circle cx="76" cy="46" r="2.6"/></g>
+<path d="M8.7 46H11.3 M74.7 46H77.3" stroke="#5E6667" stroke-width=".5"/>
+</g><text x="22" y="280" font-size="15">Secure bar with two M3 screws.</text><text x="22" y="299" font-size="15">Stops both plate and insert travel.</text></g>
+<rect x="40" y="490" width="548" height="294" rx="14" fill="#FFF"/>
+<text x="64" y="525" font-size="20" font-weight="700">Dovetail engagement · section</text>
+<g transform="translate(100 552)">
+<rect x="0" y="112" width="310" height="42" fill="#8BA9A0"/>
+<path d="M130 112L110 59H200L180 112Z" fill="#37695E"/>
+<path d="M50 0H260V112H184L205 54V47H105V54L126 112H50Z" fill="#B4C7D1" stroke="#687C89"/>
+<path d="M212 58H278" stroke="#54786C" stroke-width="1.5"/><text x="283" y="62" font-size="14">Clearance</text>
+<path d="M13 136H-8" stroke="#54786C" stroke-width="1.5"/>
+</g>
+<text x="64" y="739" font-size="15" fill="#607069">Wider rail head prevents upward removal when seated.</text>
+<text x="64" y="760" font-size="15" fill="#607069">Release by sliding back to the entry relief first.</text>
+<rect x="608" y="490" width="552" height="294" rx="14" fill="#FFF"/>
+<text x="632" y="525" font-size="20" font-weight="700">Release sequence</text>
+<g font-size="17"><text x="632" y="568">① Remove both M3 screws and lift keeper.</text><text x="632" y="606">② Slide chosen insert 10 mm rearward.</text><text x="632" y="644">③ Lift insert vertically from its relief.</text><text x="632" y="682">④ To remove baseplate, slide it rearward</text><text x="655" y="705">and lift after clearing the front lip.</text></g>
+<text x="632" y="752" font-size="14" fill="#607069">Shared bar must be reinstalled before transport.</text>
+<text x="40" y="818" font-size="14" fill="#607069">Engineering illustration of the actual test layout; cross-section enlarged. Final case proportions and battery cells are pending.</text>
+</g></svg>

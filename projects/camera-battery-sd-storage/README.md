@@ -163,3 +163,8 @@ Lakukan test print coupon dan catat hasilnya. Secara paralel, review visual conc
 - [OpenSCAD source](cad/insert-fit-coupon.scad) and [coupon STL](exports/insert-fit-coupon.stl) / [key STL](exports/insert-fit-key.stl): digitized and checked for closed-edge geometry and correct bounds, not physically tested.
 
 Decision for experiment: use a drop-in locating tongue before committing to rails or a positive locking mechanism. Actual retention, final box footprint, compatibility and production settings remain open.
+
+
+## 12. Rugged Protective Case V2 — approved branch of design
+
+The separate baseplate and individual dovetail locking concept has been approved. See [V2 design plan and assembly](variants/rugged-protective-v2/README.md), [fit-test instructions](variants/rugged-protective-v2/prototypes/fit-test.md), and prototype exports. V1 remains available. V2 uses individual short rails with drop-in relief and a shared removable rear keeper with captive M3 nuts; no adhesive. Seven prototype STLs have passed basic digital geometry checks, physical testing remains pending. Final battery-specific insert dimensions and outer case are still open.
