@@ -1,0 +1,9 @@
+# Sony rotating hook latch coupon — experimental
+
+Status: **geometry draft only, not a working or validated closure**. This explores a rotating side-entry hook rather than the earlier over-center proposal. No detent, stop, positive retention, screw length specification, or proof of engagement exists yet. Do not use for carrying equipment.
+
+Three files: [lever](../exports/sony-latch/cam-lever.stl), [shell coupon](../exports/sony-latch/cam-shell.stl), [lid coupon](../exports/sony-latch/cam-lid.stl); [OpenSCAD source](../cad/sony-latch/cam-latch-coupon.scad). A 3.4 mm nominal pivot hole is intended for a trial M3 fastener. The 4 mm integral peg uses a 4.6 mm opening. These are assumed tolerances. Orient the large flat faces on the build plate and inspect support in your slicer; horizontal peg and bores need particular attention.
+
+The standalone coupon backing is 4 mm and does not represent the actual case wall. The two coupons lack a hinge and fixture: to examine a proposed closed position, hold them parallel and coplanar with their protruding faces aligned, and place the lid coupon's bottom at shell-coupon height 28 mm, putting its peg center at height 33 mm. The lever pivot is at height 15 mm. The upright lever nominal slot center is 18 mm from its pivot. These are idealized layout positions, not verified movement or a complete assembly. The peg extends 5 mm; check lever axial position and screw retention separately. There is no designed fastener attachment to the actual case.
+
+OpenSCAD generated all three solids. No kinematic simulation, collision checks, hardware fit or physical tests have been completed. Hook engagement and release direction, pivot clearance, retaining detent, mount geometry and interference with the lid opening must be designed and validated before integration. Avoid applying loads or using actual batteries during tests.
