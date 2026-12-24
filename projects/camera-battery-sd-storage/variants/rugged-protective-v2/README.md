@@ -25,8 +25,8 @@ The enclosure direction combines rounded corners, a ribbed matte-black shell, re
 | Fit and retention experiments | 0.20 / 0.30 / 0.40 mm per-side XY | Physical test pending |
 | Product styling | Open, closed and exploded Blender concept | Done |
 | Hinge and outer latch | Replaceable-pin hinge, rotary hook and over-center quick-release coupons | CAD/STL complete; physical test pending |
-| Parametric final outer shell | Ribbed shell, lid and optional padding | Awaiting dimensions and interface tests |
-| Camera-specific inserts | Sony, SD, later other cameras | Awaiting measurements |
+| Parametric outer shell | Ribbed shell and integrated hinge for Sony 3U; compact latch and padding pending | CAD fit prototype |
+| Camera-specific inserts | Sony NP-FW50 and full-size SD | 3U fit prototype ready; real measurements/tests pending |
 
 Design starting points for the final case: shell walls 2.5–3 mm, ribs 2–3 mm, replaceable hinge pin, mechanical flip latch, optional EVA padding and gasket (no waterproof claim). PETG candidate for production, PLA/PETG for fit tests. These are unvalidated assumptions.
 
@@ -88,3 +88,17 @@ Actual prototype meshes visualized in Blender. A new 86 × 52 mm carrier and mat
 - [Prototype mesh render source](assets/renders/render-bayonet.py).
 
 The original M3-fastened keeper remains available; appropriate thumb screws are a simpler alternative if flexible washer performance is inadequate. No final lid clearance, enclosure seal, or physical retention is established. There are now **20 V2 prototype STL files** (7 original interface, 5 hinge/rotary hook, 4 quick-release latch, 4 bayonet keeper). Next: physical fit/retention validation, determine camera-specific requirements and enclosure dimensions, then integrate the chosen mechanisms into full case CAD.
+
+
+## Iteration 5 — Sony A6000 / NP-FW50 hybrid fit prototype
+
+![Sony FW50 3U prototype render](assets/renders/sony-fw50-hybrid-prototype.jpg)
+
+First camera-specific master: 2 NP-FW50 batteries + 4 full-size SD cards, on a 24 mm pitch with dual short dovetails, separate baseplate and shared tool-free bayonet keeper. Approximate closed envelope 89.2 × 98 × 49.5 mm excluding protruding hardware and future latch. 3U is the exported/tested configuration; larger capacity is parametric. The render uses nominal rectangular device envelopes, not scanned batteries/cards.
+
+- [Print and fit guide, STL links and hardware](prototypes/sony-fw50-test.md).
+- [Shallow battery fit gauge](exports/sony-fw50/fw50-fit-gauge.stl): print this first.
+- [Editable OpenSCAD master](cad/sony-fw50/sony-fw50-master.scad) and [validation script](cad/sony-fw50/validate.py).
+- [Render source](assets/renders/render-sony-fw50.py).
+
+Nine additional printable STLs (29 V2 total); basic closed-edge/positive-volume checks and 27 sampled intersection checks passed. Actual battery clearance, washer preload and hinge fit remain untested. **The compact front latch, lid retainer, and opening stop are not integrated.** Do not use this prototype to transport equipment yet.
