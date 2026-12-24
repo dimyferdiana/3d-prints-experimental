@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="850" viewBox="0 0 1000 850" role="img" aria-labelledby="title desc">
+<title id="title">Modular camera battery and memory storage — exploded view</title><desc id="desc">Universal lid, two independent inserts, and universal outer box.</desc>
+<rect width="1000" height="850" rx="24" fill="#F5F6F5"/>
+<g font-family="Arial, sans-serif" fill="#242B32">
+<text x="50" y="57" font-size="30" font-weight="700">Modular architecture</text>
+<text x="50" y="85" font-size="17" fill="#626B72">Universal enclosure + interchangeable inserts</text>
+<g transform="translate(45 95) scale(2)">
+<g stroke="#2B333D" stroke-width="1.1" stroke-linejoin="round">
+<path d="M30 45 L180 17 L255 59 L105 90 Z" fill="#59636E"/>
+<path d="M30 45 L105 90 L105 103 L30 58 Z" fill="#303741"/>
+<path d="M105 90 L255 59 L255 72 L105 103 Z" fill="#444D59"/>
+<path d="M48 45 L180 22 L237 58 L105 82 Z" fill="none" stroke="#8B96A1" stroke-width="1.3"/>
+</g>
+<path d="M104 110 V130 M238 85 V111 M100 219 V240 M203 198 V217" fill="none" stroke="#A2A9AD" stroke-width="1.2" stroke-dasharray="4 4"/>
+<g stroke="#34695E" stroke-width="1" stroke-linejoin="round">
+<path d="M37 149 L128 132 L192 169 L100 187 Z" fill="#5D978A"/>
+<path d="M37 149 L100 187 L100 211 L37 173 Z" fill="#376D62"/>
+<path d="M100 187 L192 169 L192 193 L100 211 Z" fill="#477F73"/>
+<path d="M49 150 l31 -6 l40 23 l-31 6 Z M89 142 l31 -6 l40 23 l-31 6 Z" fill="#244B44" stroke="#91C0B5"/>
+</g>
+<g stroke="#98713B" stroke-width="1" stroke-linejoin="round">
+<path d="M139 128 L185 119 L249 156 L203 165 Z" fill="#CDA76C"/>
+<path d="M139 128 L203 165 L203 189 L139 152 Z" fill="#9A743E"/>
+<path d="M203 165 L249 156 L249 180 L203 189 Z" fill="#B38A4F"/>
+<path d="M150 130 l5 -1 l43 25 l-5 1 Z" fill="#624B2B"/><path d="M160 128 l5 -1 l43 25 l-5 1 Z" fill="#624B2B"/><path d="M170 126 l5 -1 l43 25 l-5 1 Z" fill="#624B2B"/><path d="M180 124 l5 -1 l43 25 l-5 1 Z" fill="#624B2B"/>
+</g>
+<g stroke="#313943" stroke-width="1" stroke-linejoin="round">
+<path d="M27 246 L180 216 L260 263 L106 295 Z" fill="#707A86"/>
+<path d="M39 248 L180 222 L247 262 L106 284 Z" fill="#242A32" stroke="#A0A8B0"/>
+<path d="M27 246 L106 295 L106 324 L27 276 Z" fill="#343C47"/>
+<path d="M106 295 L260 263 L260 292 L106 324 Z" fill="#495360"/>
+<path d="M39 248 L106 284 L106 276 L53 246 Z" fill="#555F6B"/>
+<path d="M140 288 L170 282 L170 293 L140 299 Z" fill="#818C98"/>
+</g>
+</g>
+<g stroke="#9CA3A8" stroke-width="1.5" fill="none">
+<path d="M557 215 H638"/><path d="M370 455 H600 L638 355"/><path d="M545 408 H638"/><path d="M570 650 H638"/>
+</g>
+<g font-size="21" font-weight="700">
+<text x="652" y="205">01  Universal lid</text>
+<text x="652" y="345" fill="#376D62">02  Battery insert</text>
+<text x="652" y="403" fill="#916B33">03  SD card insert</text>
+<text x="652" y="648">04  Outer box</text>
+</g>
+<g font-size="15" fill="#626B72">
+<text x="652" y="230">Same across compatible variants</text>
+<text x="652" y="369">Swappable by battery type</text>
+<text x="652" y="427">Swappable by card capacity</text>
+<text x="652" y="673">Common mounting interface</text>
+</g>
+<path d="M50 776 H950" stroke="#D8DDDE"/>
+<text x="50" y="809" font-size="15" fill="#626B72">Concept illustration • Not to scale • Hinge, latch and interface to be engineered</text>
+</g></svg>
