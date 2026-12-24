@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="620" viewBox="0 0 1160 620">
+<rect width="1160" height="620" rx="18" fill="#EFF2EF"/>
+<g font-family="Arial, sans-serif" fill="#27312F">
+<text x="40" y="52" font-size="30" font-weight="bold">Replaceable hinge &amp; rotary hook</text>
+<text x="40" y="81" font-size="16" fill="#62716B">Test coupons · actual mechanism schematic · dimensions provisional</text>
+<rect x="40" y="103" width="525" height="460" rx="16" fill="white"/>
+<rect x="585" y="103" width="535" height="460" rx="16" fill="white"/>
+<text x="63" y="137" font-size="21" font-weight="bold">Hinge — knuckles interleave</text>
+<g transform="translate(173 164) scale(5)">
+<rect x="0" y="0" width="24" height="14" rx=".2" fill="#A0B4BA"/>
+<rect x="8" y="13" width="8" height="9" fill="#A0B4BA"/>
+<rect x="0" y="30" width="24" height="14" rx=".2" fill="#384348"/>
+<rect x="0" y="22" width="7.5" height="9" fill="#384348"/>
+<rect x="16.5" y="22" width="7.5" height="9" fill="#384348"/>
+<rect x="0" y="20" width="7.5" height="10" fill="#384348"/>
+<rect x="8" y="20" width="8" height="10" fill="#A0B4BA"/>
+<rect x="16.5" y="20" width="7.5" height="10" fill="#384348"/>
+<rect x="-3" y="24" width="30" height="2" rx=".5" fill="#CCD1D4" stroke="#7F898D" stroke-width=".25"/>
+<circle cx="5" cy="6" r="1.7" fill="#EFF2EF"/><circle cx="19" cy="6" r="1.7" fill="#EFF2EF"/>
+<circle cx="5" cy="38" r="1.7" fill="#EFF2EF"/><circle cx="19" cy="38" r="1.7" fill="#EFF2EF"/>
+</g>
+<path d="M310 289H455" stroke="#778983"/><text x="320" y="280" font-size="15">3 mm pin / M3</text>
+<path d="M303 205H455" stroke="#778983"/><text x="320" y="196" font-size="15">Moving lid leaf</text>
+<path d="M303 350H455" stroke="#778983"/><text x="320" y="341" font-size="15">Fixed body leaf</text>
+<text x="63" y="453" font-size="16">0.5 mm axial clearance at each knuckle.</text>
+<text x="63" y="480" font-size="16">Pin removable; use mechanical retention.</text>
+<text x="63" y="510" font-size="14" fill="#62716B">Flat/open orientation shown, folded sweep tested digitally.</text>
+<text x="608" y="137" font-size="21" font-weight="bold">Rotary hook — closed / released</text>
+<g transform="translate(643 164) scale(8)">
+<rect width="28" height="24" rx=".3" fill="#384348"/><rect x="28.8" width="20" height="24" rx=".3" fill="#384348"/>
+<g transform="translate(10 12)">
+<path d="M0 -6L28 -6.5A6.5 6.5 0 0 1 34.5 0A6.5 6.5 0 0 1 28 6.5L0 6A6 6 0 0 1 0 -6" fill="#A0B4BA"/>
+<path d="M28 0 A28 28 0 0 0 26.3 -9.6" stroke="#384348" stroke-width="3.8" fill="none" stroke-linecap="round"/>
+<circle r="2.2" fill="#D2D6D7"/><circle cx="10" r="2.1" fill="#DAA35D"/><circle cx="28" r="2.2" fill="#D2D6D7"/>
+</g>
+</g>
+<g font-size="15"><text x="644" y="386">Pivot</text><text x="789" y="386">Safety screw</text><text x="994" y="386">Keeper</text></g>
+<path d="M725 410Q770 465 851 410" fill="none" stroke="#5C806F" stroke-width="3"/><path d="M851 410l-15 4 8 10" fill="#5C806F"/>
+<text x="610" y="470" font-size="16">Remove safety screw; rotate 30° to release.</text>
+<text x="610" y="498" font-size="16">Keeper head must overlap the hook slot.</text>
+<text x="610" y="526" font-size="14" fill="#62716B">Prototype only; no compression or splash seal.</text>
+<text x="40" y="595" font-size="14" fill="#62716B">Hardware fit depends on actual printed tolerances; check the slicer and test before integration.</text>
+</g></svg>

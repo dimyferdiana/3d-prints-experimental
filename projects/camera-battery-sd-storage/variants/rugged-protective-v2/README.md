@@ -23,8 +23,8 @@ The enclosure direction combines rounded corners, a ribbed matte-black shell, re
 | V2 plan | Rugged shell, separate insert plate, 1U / 2U grid | Approved direction documented |
 | Interface prototype | 3U carrier, baseplate, shared rear keeper, dummy modules | CAD/STL complete |
 | Fit and retention experiments | 0.20 / 0.30 / 0.40 mm per-side XY | Physical test pending |
-| Product styling | Detailed open, closed and exploded render | Pending |
-| Hinge and outer latch | Separate replaceable prototypes | Pending |
+| Product styling | Open and closed Blender concept, exploded view pending | Open/closed done |
+| Hinge and outer latch | Separate replaceable-pin hinge and rotary hook test coupons | CAD/STL complete; physical test pending |
 | Parametric final outer shell | Ribbed shell, lid and optional padding | Awaiting dimensions and interface tests |
 | Camera-specific inserts | Sony, SD, later other cameras | Awaiting measurements |
 
@@ -37,3 +37,21 @@ Design starting points for the final case: shell walls 2.5–3 mm, ribs 2–3 mm
 - [Physical test protocol and STL links](prototypes/fit-test.md)
 
 The V1 fit coupon remains available in the parent project. This V2 prototype tests a different mechanism, so its own tolerance test is required.
+
+
+## Closure prototype and product concept — iteration 2
+
+![Rugged V2 open concept](assets/renders/rugged-v2-open.jpg)
+
+![Rugged V2 closed concept](assets/renders/rugged-v2-closed.jpg)
+
+Rendered in Blender as a styling exploration (six placeholder modules, slate/green inserts, dark ribbed shell, ochre shared keeper, two hinges). The front latch in the render is a stylized external part, not the actual rotary-hook test coupon. No enclosure or camera-specific dimensions have been finalized. [Reproducible render script](assets/renders/render-concept.py).
+
+![Hinge and rotary hook schematic](assets/closure-mechanisms.svg)
+
+- [Closure test protocol and five printable STL links](prototypes/closure-test.md).
+- [Hinge model](cad/closures/hinge-test.scad): three interlocking knuckles, replaceable M3 pin.
+- [Rotary hook model](cad/closures/rotary-latch-test.scad): rotation captures/releases keeper, separate safety screw prevents unintended rotation. A quick-release over-center compression latch remains a candidate for later development.
+- Five STL meshes passed closed-edge checks and positive volume. 13 hinge and 7 hook nominal sampled overlap checks passed. [Validation source](cad/closures/validate.py). Physical fit, retained load, actual hardware, and slicer settings remain to be tested.
+
+Next: physical dovetail/hinge/latch tests, exploded product render, and outer shell CAD once camera requirements determine the dimensions.
