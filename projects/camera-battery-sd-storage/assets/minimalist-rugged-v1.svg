@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="810" viewBox="0 0 1200 810" role="img" aria-labelledby="title desc">
+<title id="title">Minimalist Rugged V1 — enclosure design direction and locating key test</title>
+<desc id="desc">Closed enclosure, open enclosure with generic removable blank inserts, and a fit coupon with three pockets.</desc>
+<defs>
+ <linearGradient id="top" x1="0" y1="0" x2="0.9" y2="1"><stop stop-color="#50565C"/><stop offset="1" stop-color="#31363A"/></linearGradient>
+ <linearGradient id="front" x2="0.4" y2="1"><stop stop-color="#343A3F"/><stop offset="1" stop-color="#1F2428"/></linearGradient>
+ <linearGradient id="insert" x2="1" y2="1"><stop stop-color="#82988E"/><stop offset="1" stop-color="#4E7161"/></linearGradient>
+ <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<rect width="1200" height="810" rx="20" fill="#F2F3EF"/>
+<g font-family="Arial, sans-serif" fill="#222929">
+<text x="48" y="65" font-size="36" font-weight="700">Minimalist Rugged V1</text>
+<text x="49" y="94" font-size="17" fill="#67726D">Enclosure styling · replaceable platform · fit-test geometry</text>
+<rect x="48" y="120" width="534" height="385" rx="18" fill="#E6E8E3"/>
+<rect x="618" y="120" width="534" height="385" rx="18" fill="#E6E8E3"/>
+<!-- Closed enclosure -->
+<ellipse cx="311" cy="409" rx="202" ry="38" fill="#536056" opacity=".23" filter="url(#shadow)"/>
+<g stroke="#24292B" stroke-width="1.5" stroke-linejoin="round">
+<path d="M104 286 Q103 272 123 264 L324 209 Q340 205 353 213 L507 293 Q520 301 519 319 L519 348 Q518 357 504 362 L300 421 Q285 425 272 417 L121 339 Q104 331 104 316Z" fill="url(#front)"/>
+<path d="M104 281 Q108 270 122 265 L326 208 Q340 204 353 212 L507 292 Q522 300 510 310 L301 370 Q286 374 273 367 L122 289 Q108 282 104 281Z" fill="url(#top)"/>
+<path d="M122 293 L273 371 Q287 378 302 373 L517 312" fill="none" stroke="#9A9F9C" opacity=".48"/>
+<path d="M142 278 L328 227 Q338 224 347 229 L487 301 L296 353 Q287 356 278 351Z" fill="none" stroke="#6D7476"/>
+<path d="M124 305 L143 315 L143 342 L124 332Z M147 318 L154 321 L154 348 L147 344Z M499 323 L506 321 L506 348 L499 350Z" fill="#444B50"/>
+<path d="M359 357 L400 345 L400 377 L359 389 Q353 389 353 382 L353 365 Q353 359 359 357Z" fill="#68726F" stroke="#161B1B"/>
+<path d="M361 363 L393 354" stroke="#A7ADAA" stroke-width="2"/>
+</g>
+<text x="315" y="289" text-anchor="middle" transform="rotate(-15 315 289)" font-size="14" font-weight="700" fill="#B8BFBA" letter-spacing="3">GEAR CASE</text>
+<text x="72" y="158" font-size="20" font-weight="700">Closed</text><text x="72" y="183" font-size="15" fill="#68736D">Matte charcoal · perimeter ribs · recessed latch</text>
+<!-- Open enclosure conceptual -->
+<ellipse cx="887" cy="417" rx="201" ry="34" fill="#536056" opacity=".23" filter="url(#shadow)"/>
+<g stroke="#292F2F" stroke-width="1.5" stroke-linejoin="round">
+<path d="M671 321 L861 264 L1093 336 L903 398 L671 321Z" fill="#555C60"/>
+<path d="M671 321 L903 398 L903 436 L671 359Z" fill="#303638"/>
+<path d="M903 398 L1093 336 L1093 369 L903 436Z" fill="#24292B"/>
+<path d="M682 322 L861 274 L1077 338 L903 389Z" fill="#1F2526"/>
+<!-- lid upright -->
+<path d="M671 321 L659 192 L849 139 L861 264Z" fill="#343B3C"/>
+<path d="M681 307 L671 203 L838 157 L848 254Z" fill="#454E4D" stroke="#7B8682"/>
+<path d="M685 220 L831 180 M688 242 L834 202" stroke="#555E5B" opacity=".75"/>
+<!-- generic drop-in surfaces -->
+<path d="M696 322 L779 297 L871 328 L792 353Z" fill="url(#insert)"/>
+<path d="M792 353 L871 328 L871 345 L792 370Z" fill="#466253"/>
+<path d="M696 322 L792 353 L792 370 L696 339Z" fill="#5D7A68"/>
+<path d="M873 328 L958 303 L1064 338 L978 363Z" fill="#9E957C"/>
+<path d="M978 363 L1064 338 L1064 353 L978 378Z" fill="#746D58"/>
+<path d="M873 328 L978 363 L978 378 L873 343Z" fill="#888067"/>
+<path d="M716 319 L779 302 L849 326 L786 345Z M891 327 L958 309 L1044 338 L977 356Z" fill="none" stroke="#D3D8C8" opacity=".7"/>
+<path d="M948 396 L984 384 L984 414 L948 427Z" fill="#68726F"/>
+</g>
+<text x="644" y="158" font-size="20" font-weight="700">Open</text><text x="644" y="183" font-size="15" fill="#68736D">Blank inserts until battery dimensions are confirmed</text>
+<path d="M800 355 L780 463 H712" fill="none" stroke="#7F8A82"/><text x="644" y="483" font-size="14" fill="#405D4D">Swappable insert A</text>
+<path d="M972 353 L1010 463 H1105" fill="none" stroke="#7F8A82"/><text x="1128" y="483" text-anchor="end" font-size="14" fill="#6B644E">Swappable insert B</text>
+<!-- Coupon -->
+<rect x="48" y="530" width="1104" height="235" rx="18" fill="#FFF"/>
+<text x="72" y="566" font-size="21" font-weight="700">Interface fit test</text><text x="72" y="591" font-size="15" fill="#67726D">Straight-sided locating tongue; 3 clearances per side. Top view is proportionally scaled.</text>
+<g transform="translate(75 610) scale(3.65)">
+<rect x="0" y="0" width="64" height="34" rx=".25" fill="#3C4543"/>
+<rect x="5.8" y="4.8" width="12.4" height="20.4" fill="#182321" stroke="#8EA39A" stroke-width=".35"/>
+<rect x="25.7" y="4.7" width="12.6" height="20.6" fill="#182321" stroke="#8EA39A" stroke-width=".35"/>
+<rect x="45.6" y="4.6" width="12.8" height="20.8" fill="#182321" stroke="#8EA39A" stroke-width=".35"/>
+<g fill="#B5C6BE"><circle cx="12" cy="30" r=".7"/><circle cx="30.9" cy="30" r=".7"/><circle cx="33.1" cy="30" r=".7"/><circle cx="49.8" cy="30" r=".7"/><circle cx="52" cy="30" r=".7"/><circle cx="54.2" cy="30" r=".7"/></g>
+<rect x="77" y="5" width="16" height="24" fill="#627E6F"/><rect x="79" y="7" width="12" height="20" fill="#92AB9D" stroke="#CAD5CC" stroke-width=".35"/>
+</g>
+<g font-size="15" fill="#35423D" text-anchor="middle"><text x="119" y="750">0.20</text><text x="192" y="750">0.30</text><text x="265" y="750">0.40</text><text x="385" y="750">Key</text></g>
+<path d="M448 610V744" stroke="#DEE2DF"/>
+<text x="475" y="635" font-size="17" font-weight="700">Test before enclosure modeling</text>
+<text x="475" y="660" font-size="15" fill="#67726D">Print plate and key separately, invert the key,</text><text x="475" y="681" font-size="15" fill="#67726D">and test from the loosest pocket to the tightest.</text>
+<text x="475" y="709" font-size="15" fill="#67726D">A locating tongue is not a locking mechanism;</text><text x="475" y="730" font-size="15" fill="#67726D">lid retention and final mounting remain to be tested.</text>
+<text x="48" y="793" font-size="14" fill="#67726D">Design study — enclosure views are conceptual, not production CAD. Coupon geometry is independently modeled.</text>
+</g></svg>

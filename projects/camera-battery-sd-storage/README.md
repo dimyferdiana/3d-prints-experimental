@@ -2,8 +2,8 @@
 
 **Design direction:** Minimalist rugged  
 **Printer:** Creality K2 SE  
-**Status:** Concept / planning — not yet print-ready  
-**Revision:** v0.1 — 2026-12-24
+**Status:** Enclosure concept + interface fit-test prototype; final enclosure not yet print-ready  
+**Revision:** v0.2 — 2026-12-24
 
 ## 1. Product brief
 
@@ -137,13 +137,29 @@ projects/camera-battery-sd-storage/
   assets/
     modular-architecture.svg
     product-configurations.svg
-  cad/           # master parametric model (planned)
-  exports/       # STL / 3MF / STEP per part (planned)
-  prototypes/   # print settings, fit-test notes, photos (planned)
+    minimalist-rugged-v1.svg
+  cad/
+    insert-fit-coupon.scad
+  exports/
+    insert-fit-coupon.stl
+    insert-fit-key.stl
+  prototypes/
+    insert-fit-test.md
 ```
 
-Folder planned belum dibuat karena belum ada file CAD maupun prototype. Gunakan nama versi dan catat perubahan sebelum setiap iterasi. Repository ini bersifat publik, sehingga hindari memasukkan data pelanggan, nomor seri, atau desain privat tanpa persetujuan.
+Source dan export saat ini hanya untuk fit coupon; belum ada CAD enclosure final. Gunakan nama versi dan catat perubahan sebelum setiap iterasi. Repository ini bersifat publik, sehingga hindari memasukkan data pelanggan, nomor seri, atau desain privat tanpa persetujuan.
 
 ## 10. Next step
 
-Konfirmasi tipe baterai Sony dan kapasitas untuk versi pertama, kemudian buat visual desain minimalist rugged yang lebih detail. Setelah disetujui, lanjutkan ke measurement sheet, model parametrik, dan test print untuk menentukan clearance final.
+Lakukan test print coupon dan catat hasilnya. Secara paralel, review visual concept V1, konfirmasi tipe baterai Sony serta kapasitas, dan ukur dimensi. Setelah itu modelkan casing dan insert sesungguhnya.
+
+
+## 11. V0.2 — independent design work
+
+![Minimalist Rugged V1 concept and fit-test geometry](assets/minimalist-rugged-v1.svg)
+
+- [Visual concept](assets/minimalist-rugged-v1.svg): closed/open enclosure styling and removable blank inserts; no fixed box dimensions yet.
+- [Fit-test protocol](prototypes/insert-fit-test.md): test 0.20, 0.30, and 0.40 mm XY clearance per side with a straight-sided locating tongue.
+- [OpenSCAD source](cad/insert-fit-coupon.scad) and [coupon STL](exports/insert-fit-coupon.stl) / [key STL](exports/insert-fit-key.stl): digitized and checked for closed-edge geometry and correct bounds, not physically tested.
+
+Decision for experiment: use a drop-in locating tongue before committing to rails or a positive locking mechanism. Actual retention, final box footprint, compatibility and production settings remain open.
