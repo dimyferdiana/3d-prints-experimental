@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="775" viewBox="0 0 1180 775" role="img" aria-labelledby="title desc">
+<title id="title">Over-center quick-release latch prototype</title><desc id="desc">Three top views of the two-coupon test fixture, lever, slotted draw link, and keeper, showing closed, dead centre, and releasing states.</desc>
+<rect width="1180" height="775" rx="18" fill="#EFF2EF"/>
+<defs>
+<g id="body"><rect width="38" height="40" rx=".4" fill="#3D484D"/><g fill="#B8C4C4"><circle cx="6" cy="4" r="1.7"/><circle cx="32" cy="4" r="1.7"/><circle cx="6" cy="36" r="1.7"/><circle cx="32" cy="36" r="1.7"/></g><circle cx="5.7" cy="8.9" r="2.2" fill="#68777A"/></g>
+<g id="catch"><rect width="26" height="24" rx=".4" fill="#3D484D"/><g fill="#B8C4C4"><circle cx="4" cy="4" r="1.7"/><circle cx="22" cy="4" r="1.7"/><circle cx="4" cy="20" r="1.7"/><circle cx="22" cy="20" r="1.7"/></g><circle cx="13.2" cy="12" r="5" fill="#68777A"/></g>
+<g id="lever"><path d="M0-5 19-3.5A3.5 3.5 0 0 1 19 3.5L0 5A5 5 0 0 1 0-5Z" fill="#A6B6BF" stroke="#677E88" stroke-width=".25"/><circle cx="0" cy="0" r="1.7" fill="#D8E0E0"/><circle cx="9" cy="0" r="1.7" fill="#D8E0E0"/></g>
+<g id="link"><path d="M0-4.8 40.8-5.2A5.2 5.2 0 0 1 40.8 5.2L0 4.8A4.8 4.8 0 0 1 0-4.8Z" fill="#C99D65" stroke="#946B3D" stroke-width=".2"/><path d="M40.8 0L34.8-9" stroke="#3D484D" stroke-width="4" stroke-linecap="round"/><circle r="1.7" fill="#D8E0E0"/></g>
+<g id="panels"><use href="#body"/><use href="#catch" x="43.3" y="8"/><path d="M24 20H56.5" fill="none" stroke="#A1B4B2" stroke-width=".25" stroke-dasharray="1.2 1.2"/></g>
+</defs>
+<g font-family="Arial,sans-serif" fill="#25322E">
+<text x="36" y="56" font-size="31" font-weight="700">Over-center quick-release latch</text>
+<text x="36" y="84" font-size="16" fill="#61706B">Planar fit prototype · hinge axis perpendicular to drawing · no glue or screw removal during actuation</text>
+<!-- Plan view, flip Y so positive angle is CCW. -->
+<g transform="translate(36 113)"><rect width="356" height="360" rx="14" fill="white"/><text x="18" y="34" font-size="21" font-weight="700">1. Closed · 196°</text>
+<g transform="translate(20 240) scale(4.45 -4.45)"><use href="#panels"/><use href="#lever" transform="translate(24 20) rotate(196)"/><use href="#link" transform="translate(15.349 17.519) rotate(3.45)"/><g fill="#E1E5E5"><circle cx="24" cy="20" r="1.5"/><circle cx="15.349" cy="17.519" r="1.5"/><circle cx="56.5" cy="20" r="1.5"/></g></g>
+<text x="18" y="272" font-size="15">Draw link passes over center;</text><text x="18" y="293" font-size="15">tension biases lever toward stop.</text><text x="18" y="325" font-size="14" fill="#62716B">Requires tested preload.</text></g>
+<g transform="translate(412 113)"><rect width="356" height="360" rx="14" fill="white"/><text x="18" y="34" font-size="21" font-weight="700">2. Dead centre · 180°</text>
+<g transform="translate(20 240) scale(4.45 -4.45)"><use href="#body"/><use href="#catch" x="43.05" y="8"/><path d="M24 20H56.25" stroke="#A1B4B2" stroke-width=".25" stroke-dasharray="1.2 1.2"/><use href="#lever" transform="translate(24 20) rotate(180)"/><use href="#link" transform="translate(15 20) rotate(0)"/><g fill="#E1E5E5"><circle cx="24" cy="20" r="1.5"/><circle cx="15" cy="20" r="1.5"/><circle cx="56.25" cy="20" r="1.5"/></g></g>
+<text x="18" y="272" font-size="15">Nominal model requires up to</text><text x="18" y="293" font-size="15">0.25 mm compliance across centre.</text><text x="18" y="325" font-size="14" fill="#62716B">This is a geometric estimate.</text></g>
+<g transform="translate(788 113)"><rect width="356" height="360" rx="14" fill="white"/><text x="18" y="34" font-size="21" font-weight="700">3. Release · 110°</text>
+<g transform="translate(20 240) scale(4.45 -4.45)"><use href="#panels"/><use href="#lever" transform="translate(24 20) rotate(110)"/><use href="#link" transform="translate(20.922 28.457) rotate(-1.51)"/><g fill="#E1E5E5"><circle cx="24" cy="20" r="1.5"/><circle cx="20.922" cy="28.457" r="1.5"/><circle cx="56.5" cy="20" r="1.5"/></g></g>
+<text x="18" y="272" font-size="15">Slack allows keeper shank to follow</text><text x="18" y="293" font-size="15">the diagonal exit slot.</text><text x="18" y="325" font-size="14" fill="#62716B">Guide hook out manually.</text></g>
+<rect x="36" y="496" width="1108" height="231" rx="14" fill="white"/>
+<text x="58" y="530" font-size="21" font-weight="700">Hardware stack · side view (schematic)</text>
+<g transform="translate(90 553)"><rect x="0" y="116" width="370" height="20" fill="#3D484D"/><rect x="0" y="92" width="250" height="20" fill="#A6B6BF"/><rect x="120" y="77" width="28" height="15" fill="#B9C4C6"/><rect x="120" y="57" width="250" height="20" fill="#C99D65"/><rect x="325" y="82" width="35" height="34" fill="#3D484D"/><g fill="#BECACC" stroke="#819094"><rect x="28" y="86" width="12" height="54"/><rect x="22" y="82" width="24" height="7"/><rect x="128" y="53" width="12" height="63"/><rect x="122" y="49" width="24" height="7"/><rect x="336" y="51" width="12" height="93"/><rect x="329" y="48" width="26" height="7"/></g></g>
+<g transform="translate(529 557)" font-size="15"><rect width="17" height="17" fill="#3D484D"/><text x="25" y="14">Body / keeper coupons</text><rect y="30" width="17" height="17" fill="#A6B6BF"/><text x="25" y="44">Lever</text><rect y="60" width="17" height="17" fill="#C99D65"/><text x="25" y="74">Draw link</text><rect y="90" width="17" height="17" fill="#BECACC"/><text x="25" y="104">M3 hardware + spacer</text></g>
+<text x="805" y="573" font-size="15">Pivot heads must clear link.</text><text x="805" y="598" font-size="15">Keeper washer retains link vertically.</text><text x="805" y="623" font-size="15">Locknuts retain rotating pins.</text><text x="805" y="649" font-size="15">Check actual hardware fit.</text>
+<text x="36" y="756" font-size="14" fill="#62716B">Test layout only. No rated clamp force, drop protection, or seal claimed.</text>
+</g></svg>
