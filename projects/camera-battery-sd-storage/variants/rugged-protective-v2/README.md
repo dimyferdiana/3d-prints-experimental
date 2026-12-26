@@ -109,3 +109,10 @@ Nine additional printable STLs (29 V2 total); basic closed-edge/positive-volume 
 ![Sony lid retainer](assets/renders/sony-fw50-retainer.jpg)
 
 A revised 3U lid, screw-retained plate and three removable TPU pads limit nominal device lift without adhesive or assumed preload. The shell and insert system are unchanged. Four new STL exports and 24 sampled geometry checks passed; actual print fit, hardware, elastic retention and transport remain unverified. [Print and test guide](prototypes/sony-retainer-test.md) · [OpenSCAD master](cad/sony-retainer/retainer.scad). The compact latch remains a separate [v0.4 test coupon](prototypes/sony-flex-v04-test.md); hinge stop and final integration are pending.
+
+
+## Sony dual hinge opening stop — 110° engineering fit prototype
+
+![Rear hinge stop mechanism](assets/renders/sony-fw50-hinge-stop.jpg)
+
+Two integral stop pairs limit nominal lid travel at 110 degrees without extra hardware. Revised full shell and retainer-compatible lid plus two small one-hinge coupons are exported. Basic mesh tests and 25 sampled geometry assertions passed, including deliberate overtravel obstruction. The rear envelope increases by 5 mm. Actual strength, pin fit, angle, tipping stability and physical retention remain untested. [Print/test guide and STL links](prototypes/sony-hinge-stop-test.md) · [CAD](cad/sony-hinge-stop/hinge-stop.scad). Compact front latch integration and full physical validation remain pending.
