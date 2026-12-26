@@ -1,0 +1,22 @@
+file,quantity,material,bounding_size_mm,solid_volume_mm3,sha256,repository_source
+01_rigid/01-shell.stl,1,PETG,89.2 x 103.0 x 48.3,60712.237,dbb834397e0f7f5fb6aac48587a63ecd2d50b2712205c6b1e40fcf867c7dbb7b,sony-v1/shell.stl
+01_rigid/02-lid.stl,1,PETG,86.0 x 100.0 x 8.2,23950.013,a1ca5b57757c573bb2c72d8dd370792fade911b76bdcc9f4c6bd3ea44c8d7bff,sony-v1/lid.stl
+01_rigid/03-baseplate.stl,1,PETG,72.0 x 65.0 x 5.4,14646.225,4a2c245eaeded2f590f1f46f8bc0b3c35e37d7cfcb86aa444ec81e84b455c7d4,sony-fw50/fw50-baseplate.stl
+01_rigid/04-keeper.stl,1,PETG,76.0 x 25.7 x 9.5,12561.4,a359cc1334e6ad8da3ae7af4c1b08e4e3febf00af5f26c2a9a69940bf4d0d6f9,sony-fw50/fw50-keeper.stl
+01_rigid/05-battery-insert.stl,2,PETG,22.0 x 50.0 x 28.0,8819.577,1df45b40f51672187c4de0c191cc2c05239b0e6bffc76910ed6de71e7482c0cb,sony-fw50/fw50-battery.stl
+01_rigid/06-sd-insert.stl,1,PETG,22.0 x 50.0 x 28.0,23334.865,d5bc7c485d471a0c099b1dc8c4c747b0ebfa296a367a5344f9a80d3dc2049b90,sony-fw50/fw50-sd.stl
+01_rigid/07-bayonet-key.stl,2,PETG,12.0 x 6.0 x 16.65,404.384,502398bbc40fa2bf5c98ccb536e7f2aa5357302d271f09880cb50100df4b4e07,tool-free/bayonet-key.stl
+01_rigid/08-latch.stl,1,PETG,14.0 x 35.5 x 5.0,839.794,246eec303f58cf03e9b5caf42c05d7ae81e49e353d8966be14e7b72ebd700bb6,sony-latch/flex-v04-beam.stl
+01_rigid/09-retainer-plate.stl,1,PETG,72.0 x 60.0 x 1.6,6470.685,7c2ce5c1871396d4964dab1f70927eb1f7de0e63a22e5ef780903ac89c4f4a3d,sony-retainer/plate.stl
+02_flexible/10-bayonet-washer.stl,2,TPU,9.298 x 9.6 x 3.0,122.329,81129de549d718a584030897422aa93e23a53d6413702519ecbbeb6e60b656ea,tool-free/bayonet-washer.stl
+02_flexible/11-battery-pad.stl,2,TPU,16.0 x 30.3 x 4.7,1411.922,7c7b1e8dcb4b12e1a00f300216e4fb30ed056113552b4818ab693c6c6e1428af,sony-retainer/battery-pad.stl
+02_flexible/12-sd-pad.stl,1,TPU,20.0 x 22.3 x 4.7,1211.922,2d802b25fd4643adabb4af6947c54b2be49d1a99415f5874551c3509cfca7e19,sony-retainer/sd-pad.stl
+03_test_first/battery-fit-gauge.stl,1,PLA/PETG,22.0 x 50.0 x 12.0,6570.45,620571fcd2eb6bb8d8c8fc7b8acfaada8e84b544718c1e4bf0e63c18faf2d7ae,sony-fw50/fw50-fit-gauge.stl
+03_test_first/battery-dummy.stl,2,PLA/PETG,18.5 x 45.0 x 31.8,26473.5,e21372ed9e6acb4052e13978540aca598db1a4b47281d382fb6ca85c481941b5,sony-fw50/fw50-battery-dummy.stl
+03_test_first/sd-dummy.stl,4,PLA/PETG,2.1 x 24.0 x 32.0,1612.8,2bb320912c8d7bde3167ae1bb4bafe53c19627b8831672b8e4d9ca72b0b88419,sony-fw50/fw50-sd-dummy.stl
+03_test_first/hinge-shell-coupon.stl,1,PETG,30.5 x 15.5 x 15.3,1858.91,030f7dac1f5873a5fe29513f6065d53eadb7a4d37f7317f78d9304002aa3f8cf,sony-hinge-stop/shell-coupon.stl
+03_test_first/hinge-lid-coupon.stl,1,PETG,30.5 x 16.0 x 8.2,1324.771,a7573c9355d344578397e479c24f09a42e8626c752755fdb34bad9a49f59fde8,sony-hinge-stop/lid-coupon.stl
+03_test_first/latch-shell-fixture.stl,1,PETG,30.0 x 61.5 x 32.5,16714.185,ec97262cae6d42a0aabe9a20dbd576f6a104c9c7415956510bc2f958c246795f,sony-latch/hinged-shell.stl
+03_test_first/latch-lid-fixture.stl,1,PETG,30.0 x 63.5 x 14.0,4109.17,fc332043f2d3d24bff40e1d36e101651b89d08db4a8d6d6a03831a5d32300a19,sony-latch/hinged-lid.stl
+03_test_first/bayonet-carrier-coupon.stl,1,PETG,86.0 x 52.0 x 12.0,18850.055,69a510f30c890136d2435ba6e4b93d7e7ffabfd03277648ba3f2e7672b006b69,tool-free/bayonet-carrier.stl
+03_test_first/bayonet-keeper-coupon.stl,1,PETG,76.0 x 21.0 x 9.5,10239.6,f6e1949d4fb0182e185ea9ae4b59815b59ff1c94eb9f8487e6405dd1aef55ba8,tool-free/bayonet-keeper.stl

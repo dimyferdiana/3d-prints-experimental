@@ -116,3 +116,12 @@ A revised 3U lid, screw-retained plate and three removable TPU pads limit nomina
 ![Rear hinge stop mechanism](assets/renders/sony-fw50-hinge-stop.jpg)
 
 Two integral stop pairs limit nominal lid travel at 110 degrees without extra hardware. Revised full shell and retainer-compatible lid plus two small one-hinge coupons are exported. Basic mesh tests and 25 sampled geometry assertions passed, including deliberate overtravel obstruction. The rear envelope increases by 5 mm. Actual strength, pin fit, angle, tipping stability and physical retention remain untested. [Print/test guide and STL links](prototypes/sony-hinge-stop-test.md) · [CAD](cad/sony-hinge-stop/hinge-stop.scad). Compact front latch integration and full physical validation remain pending.
+
+
+## Sony A6000 NP-FW50 v1.0 — complete engineering print prototype
+
+![Sony v1.0 assembled](assets/renders/sony-v1-open.jpg)
+
+![Sony v1.0 exploded](assets/renders/sony-v1-exploded.jpg)
+
+The integrated 3U model includes the manual captive latch, 110° stops, separate dovetail plate, bayonet keeper, two NP-FW50 inserts, four SD slots, and removable lid retainer with TPU pads. **[Download the complete STL print ZIP](exports/sony-v1/sony-np-fw50-v1-print-package.zip)** (21 STL files: 12 unique main models / 16 main printed pieces, plus 9 test/dummy models). [Print and assembly guide](prototypes/sony-v1-print-guide.md) · [Print manifest](exports/sony-v1/print-manifest.csv) · [Full CAD master](cad/sony-v1/sony-v1.scad). All packaged meshes passed basic mesh checks, and 33 sampled integration assertions passed. ZIP verified. This is ready for slicer preparation and prototype printing, not production qualification or machine-ready G-code. Actual filament profile, hardware, physical fit/strength, and transport retention remain unverified; start with gauge and coupons. Prior prototypes are retained as history.
