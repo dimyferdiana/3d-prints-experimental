@@ -102,3 +102,10 @@ First camera-specific master: 2 NP-FW50 batteries + 4 full-size SD cards, on a 2
 - [Render source](assets/renders/render-sony-fw50.py).
 
 Nine additional printable STLs (29 V2 total); basic closed-edge/positive-volume checks and 27 sampled intersection checks passed. Actual battery clearance, washer preload and hinge fit remain untested. **The compact front latch, lid retainer, and opening stop are not integrated.** Do not use this prototype to transport equipment yet.
+
+
+## Sony lid retainer — modular padding fit prototype
+
+![Sony lid retainer](assets/renders/sony-fw50-retainer.jpg)
+
+A revised 3U lid, screw-retained plate and three removable TPU pads limit nominal device lift without adhesive or assumed preload. The shell and insert system are unchanged. Four new STL exports and 24 sampled geometry checks passed; actual print fit, hardware, elastic retention and transport remain unverified. [Print and test guide](prototypes/sony-retainer-test.md) · [OpenSCAD master](cad/sony-retainer/retainer.scad). The compact latch remains a separate [v0.4 test coupon](prototypes/sony-flex-v04-test.md); hinge stop and final integration are pending.
